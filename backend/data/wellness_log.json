@@ -1,0 +1,43 @@
+{
+    "Pramit": [
+        {
+            "timestamp": "2025-11-23T12:00:00Z",
+            "mood": "very stressed due to heavy workload",
+            "energy": "3 out of 5",
+            "goals": [
+                "complete internship work"
+            ],
+            "summary": "Pramit is feeling stressed with moderate energy, aiming to complete internship work."
+        },
+        {
+            "timestamp": "2025-11-23T12:30:00Z",
+            "mood": "a bit relaxed",
+            "energy": "5 out of 5",
+            "goals": [
+                "complete math challenge",
+                "do college work"
+            ],
+            "summary": "Pramit is feeling relaxed with high energy, aiming to complete a math challenge and college work."
+        },
+        {
+            "timestamp": "2023-11-15T10:00:00Z",
+            "mood": "a bit relaxed",
+            "energy": "4 out of 5",
+            "goals": [
+                "do college work"
+            ],
+            "summary": "Pramit is feeling a bit relaxed with moderate energy, aiming to do college work."
+        }
+    ],
+    "Rohan": [
+        {
+            "timestamp": "2024-04-23T10:00:00Z",
+            "mood": "stressed",
+            "energy": "three out of five",
+            "goals": [
+                "complete college assignments"
+            ],
+            "summary": "Prameet is feeling stressed with moderate energy and focusing on college assignments."
+        }
+    ]
+}
