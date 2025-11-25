@@ -1,0 +1,14 @@
+[
+    {
+        "id": "variables",
+        "title": "Variables",
+        "summary": "Variables are like containers that store data values. In programming, we use them to save information—like a number, a name, or a list—so we can use or modify it later in our code. Think of it as labeling a box: you put something in, write a name on the box, and later you can find it just by looking for that name.",
+        "sample_question": "Can you explain what a variable is in your own words, and give me an example of something you might store in one?"
+    },
+    {
+        "id": "loops",
+        "title": "Loops",
+        "summary": "Loops allow you to repeat a block of code multiple times without rewriting it. The two most common types are 'for loops', which repeat for a specific number of times or over a list of items, and 'while loops', which keep running as long as a certain condition is true. They are essential for automating repetitive tasks.",
+        "sample_question": "What is the main difference between a for loop and a while loop, and when might you choose one over the other?"
+    }
+]
