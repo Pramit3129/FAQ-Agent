@@ -1,0 +1,47 @@
+[
+    {
+        "category": "General",
+        "question": "What is Uber for Business?",
+        "answer": "Uber for Business is a platform that allows companies to manage and track business travel, meal programs, and more through a single dashboard. Employees can connect their personal Uber accounts to the company's business account, and rides are charged to a central company account."
+    },
+    {
+        "category": "Pricing",
+        "question": "Is there a cost to sign up for Uber for Business?",
+        "answer": "No, there are no upfront costs or minimum spending requirements to use Uber for Business. You only pay for the trips and meals your team uses."
+    },
+    {
+        "category": "Pricing",
+        "question": "How does billing work?",
+        "answer": "We offer flexible billing options. The default is 'Pay per Trip', where the company is charged after each ride. Eligible organizations may also qualify for monthly billing. You can also centrally charge to a single company credit card."
+    },
+    {
+        "category": "Pricing",
+        "question": "What about GST and Service Fees?",
+        "answer": "For transportation services, 5% GST is applicable. Uber charges a service fee which attracts 18% GST. We provide separate invoices for these, and e-invoices for the service fees are available on the dashboard."
+    },
+    {
+        "category": "Features",
+        "question": "Can I integrate this with my expense management system?",
+        "answer": "Yes, Uber for Business integrates with major expense providers like SAP Concur, Expensify, Zoho Expense, and others for automatic billing and reconciliation."
+    },
+    {
+        "category": "Features",
+        "question": "What kind of controls do I have?",
+        "answer": "You can set specific limits and allowances based on day, time, location, and budget. You also get monthly reports to track spending and usage."
+    },
+    {
+        "category": "Safety",
+        "question": "Is it safe for my employees?",
+        "answer": "Safety is a top priority. Features include 'Share your trip' to share live status, an in-app SOS button connecting to local police, and a 24x7 safety helpline. We also anonymize phone numbers."
+    },
+    {
+        "category": "Services",
+        "question": "What other services do you offer besides rides?",
+        "answer": "Besides rides, we offer programs for food delivery (Uber Eats for Business), bulk gift card purchases, and vouchers for clients or events."
+    },
+    {
+        "category": "Rides",
+        "question": "What types of cars are available?",
+        "answer": "In India, we offer UberGO and UberX for affordable rides, UberXL for groups (up to 6), Uber Premier for comfort, and even Uber Auto and Moto for quick commutes."
+    }
+]

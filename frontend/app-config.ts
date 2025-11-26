@@ -20,20 +20,20 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG_DEFAULTS: AppConfig = {
-  companyName: 'LiveKit',
-  pageTitle: 'LiveKit Voice Agent',
-  pageDescription: 'A voice agent built with LiveKit',
+  companyName: 'Uber for Business',
+  pageTitle: 'Uber SDR Assistant | AI-Powered Sales Agent',
+  pageDescription: 'Your intelligent sales development representative for Uber for Business. Get instant answers about pricing, features, and integrations.',
 
   supportsChatInput: true,
   supportsVideoInput: true,
-  supportsScreenShare: true,
+  supportsScreenShare: false,
   isPreConnectBufferEnabled: true,
 
   logo: '/lk-logo.svg',
-  accent: '#002cf2',
+  accent: '#000000',
   logoDark: '/lk-logo-dark.svg',
-  accentDark: '#1fd5f9',
-  startButtonText: 'Start call',
+  accentDark: '#ffffff',
+  startButtonText: 'Start Conversation',
 
   // for LiveKit Cloud Sandbox
   sandboxId: undefined,
